@@ -7,6 +7,7 @@ Each sample is a small, runnable Python script built on the official orchestrati
 | # | Pattern | Zava scenario | Sample |
 |---|---------|---------------|--------|
 | 1 | [Sequential](https://learn.microsoft.com/agent-framework/workflows/orchestrations/sequential) | Product launch copy: copywriter → brand reviewer → German localizer | [`samples/01_sequential`](samples/01_sequential) |
+| 2 | [Concurrent](https://learn.microsoft.com/agent-framework/workflows/orchestrations/concurrent) | Product idea check: pricing, sustainability and legal assess in parallel | [`samples/02_concurrent`](samples/02_concurrent) |
 
 ## Prerequisites
 
