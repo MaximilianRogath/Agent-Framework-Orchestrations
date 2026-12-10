@@ -22,6 +22,7 @@ from zava import get_chat_client
 
 
 async def main() -> None:
+    """Ask all experts in parallel and let the decision lead merge their views."""
     client = get_chat_client()
     decision_lead = create_decision_lead(client)
 

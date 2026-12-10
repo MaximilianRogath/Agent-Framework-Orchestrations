@@ -21,6 +21,7 @@ from zava import get_chat_client
 
 
 async def main() -> None:
+    """Ask all experts in parallel and print their assessments."""
     client = get_chat_client()
 
     workflow = ConcurrentBuilder(participants=create_experts(client)).build()

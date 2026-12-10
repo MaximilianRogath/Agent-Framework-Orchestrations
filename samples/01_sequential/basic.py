@@ -32,6 +32,7 @@ Target audience: ambitious DIYers renovating their home.
 
 
 async def main() -> None:
+    """Run the launch-copy pipeline and stream each step."""
     client = get_chat_client()
 
     copywriter = Agent(

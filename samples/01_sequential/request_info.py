@@ -52,6 +52,7 @@ async def handle_events(stream: AsyncIterable[WorkflowEvent]) -> dict[str, Agent
 
 
 async def main() -> None:
+    """Run the launch-copy pipeline with a human review before localization."""
     client = get_chat_client()
 
     copywriter = Agent(

@@ -20,3 +20,11 @@ packages = ["src/zava"]
 
 [tool.ruff]
 line-length = 120
+
+[tool.ruff.lint]
+# PEP 8 (E, W), pyflakes (F), import order (I), PEP 8 naming (N), PEP 257 docstrings (D),
+# modern syntax (UP), likely bugs (B), simplifications (SIM).
+select = ["E", "W", "F", "I", "N", "D", "UP", "B", "SIM"]
+
+[tool.ruff.lint.pydocstyle]
+convention = "google"

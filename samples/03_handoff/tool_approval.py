@@ -64,6 +64,7 @@ def answer(request: WorkflowEvent) -> Any:
 
 
 async def main() -> None:
+    """Run the support chat with human approval for refunds."""
     client = get_chat_client()
     triage, specialists = create_support_team(client)
 

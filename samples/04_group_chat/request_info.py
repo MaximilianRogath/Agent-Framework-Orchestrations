@@ -49,6 +49,7 @@ async def handle_events(stream: AsyncIterable[WorkflowEvent]) -> dict[str, Agent
 
 
 async def main() -> None:
+    """Run the campaign workshop with a human review of the planner's brief."""
     client = get_chat_client()
     creative, critic, planner = create_campaign_team(client)
 

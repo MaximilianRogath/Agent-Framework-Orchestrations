@@ -1,3 +1,5 @@
+"""Helpers for printing streamed agent output."""
+
 from agent_framework import AgentResponseUpdate
 
 

@@ -48,6 +48,7 @@ async def handle_events(stream: AsyncIterable[WorkflowEvent]) -> dict[str, Magen
 
 
 async def main() -> None:
+    """Run the site selection with a human review of the manager's plan."""
     client = get_chat_client()
     team = create_site_team(client)
 

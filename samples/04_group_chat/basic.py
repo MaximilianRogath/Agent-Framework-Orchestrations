@@ -20,6 +20,7 @@ from zava import delta_text, get_chat_client
 
 
 async def main() -> None:
+    """Run the campaign workshop moderated by the manager agent."""
     client = get_chat_client()
     participants = create_campaign_team(client)
 

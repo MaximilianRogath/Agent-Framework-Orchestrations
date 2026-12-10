@@ -39,6 +39,7 @@ def handle_events(events: list[WorkflowEvent]) -> list[WorkflowEvent]:
 
 
 async def main() -> None:
+    """Run the support chat, reading customer replies from the console."""
     triage, specialists = create_support_team(get_chat_client())
 
     workflow = HandoffBuilder(participants=[triage, *specialists]).with_start_agent(triage).build()

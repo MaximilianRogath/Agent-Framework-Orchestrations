@@ -1,3 +1,5 @@
+"""Foundry chat client factory."""
+
 import os
 
 from agent_framework.foundry import FoundryChatClient

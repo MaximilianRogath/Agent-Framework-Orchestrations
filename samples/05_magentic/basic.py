@@ -20,6 +20,7 @@ from zava import delta_text, get_chat_client
 
 
 async def main() -> None:
+    """Run the site selection and stream the manager's plan and progress."""
     client = get_chat_client()
     team = create_site_team(client)
 

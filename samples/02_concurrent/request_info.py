@@ -43,6 +43,7 @@ async def handle_events(stream: AsyncIterable[WorkflowEvent]) -> dict[str, Agent
 
 
 async def main() -> None:
+    """Ask all experts in parallel with a human review of each assessment."""
     client = get_chat_client()
     decision_lead = create_decision_lead(client)
 
