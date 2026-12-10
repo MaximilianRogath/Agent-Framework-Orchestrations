@@ -42,3 +42,7 @@ uv run samples/01_sequential/basic.py
 src/zava/client.py   # FoundryChatClient shared by all samples
 samples/<pattern>/   # one folder per orchestration pattern, each with its own README
 ```
+
+## License
+
+MIT, see [LICENSE](LICENSE).
