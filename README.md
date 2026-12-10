@@ -8,6 +8,7 @@ Each sample is a small, runnable Python script built on the official orchestrati
 |---|---------|---------------|--------|
 | 1 | [Sequential](https://learn.microsoft.com/agent-framework/workflows/orchestrations/sequential) | Product launch copy: copywriter → brand reviewer → German localizer | [`samples/01_sequential`](samples/01_sequential) |
 | 2 | [Concurrent](https://learn.microsoft.com/agent-framework/workflows/orchestrations/concurrent) | Product idea check: pricing, sustainability and legal assess in parallel | [`samples/02_concurrent`](samples/02_concurrent) |
+| 3 | [Handoff](https://learn.microsoft.com/agent-framework/workflows/orchestrations/handoff) | Customer service: triage routes to orders, returns, product advice; refunds need approval | [`samples/03_handoff`](samples/03_handoff) |
 
 ## Prerequisites
 
