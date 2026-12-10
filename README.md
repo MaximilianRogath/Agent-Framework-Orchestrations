@@ -10,6 +10,7 @@ Each sample is a small, runnable Python script built on the official orchestrati
 | 2 | [Concurrent](https://learn.microsoft.com/agent-framework/workflows/orchestrations/concurrent) | Product idea check: pricing, sustainability and legal assess in parallel | [`samples/02_concurrent`](samples/02_concurrent) |
 | 3 | [Handoff](https://learn.microsoft.com/agent-framework/workflows/orchestrations/handoff) | Customer service: triage routes to orders, returns, product advice; refunds need approval | [`samples/03_handoff`](samples/03_handoff) |
 | 4 | [Group Chat](https://learn.microsoft.com/agent-framework/workflows/orchestrations/group-chat) | Campaign workshop: a manager moderates creative, critic and planner | [`samples/04_group_chat`](samples/04_group_chat) |
+| 5 | [Magentic](https://learn.microsoft.com/agent-framework/workflows/orchestrations/magentic) | Store site selection: a planning manager steers a researcher and an analyst | [`samples/05_magentic`](samples/05_magentic) |
 
 ## Prerequisites
 
