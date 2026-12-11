@@ -1,6 +1,6 @@
 # Zava Agent Orchestrations
 
-> Last updated: 2026-12-10
+> Last updated: 2026-12-11
 
 Runnable Python samples for the five multi-agent orchestration patterns in [Microsoft Agent Framework](https://learn.microsoft.com/agent-framework/overview/). All samples follow one story: **Zava**, a fictional home-improvement retailer, uses teams of AI agents for everyday business tasks, from writing product copy to choosing the site for a new store.
 
